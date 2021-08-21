@@ -1,7 +1,3 @@
-In my efforts to write a new DIC, it seemed prudent to use [Dice](https://github.com/Level-2/Dice) as a starting point as I have contributed to it previously and understand it well. However, there are a lot of other DIC libraries out there, and they often vary quite a lot in how they work. This is probably a large part of why PSR-11 only specifies two methods that all DICs should be able to agree on.
-
-I intend to use this space to document my research into the paradigms used by other PHP DICs I can find, which will inform my further development of this library. Under each heading I will list the principles underpinning each library and a bit about how it accomplishes them -- along with any opinions I may have about it.
-
 ## [Dice](https://github.com/Level-2/Dice)
 ### Principles
 * Fast and small; achieved via memoization and a reduced amount of ideal OOP
@@ -34,11 +30,3 @@ I intend to use this space to document my research into the paradigms used by ot
 * I have found a limited set of circumstances in which the DIC object might actually need to be passed into objects and can't be avoided. So this could be a useful feature to build in.
 * As it stands, Dice can't truly replace all factories -- and it would probably be useful to have some factory functionality built in so that it might can come closer to achieving that goal.
 * Dice's support for JSON configuration seems unnecessary. The author says it improves separation of concerns and is cleaner, but I disagree. Writing the config in actual PHP has several advantages, and Dice's workarounds for accomplishing some of the rules in JSON are clunky at best.
-
-
-## [Capsule DI](https://github.com/capsulephp/di)
-
-## Aura DI
-
-## Auryn
-
