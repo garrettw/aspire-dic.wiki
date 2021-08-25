@@ -1,0 +1,2 @@
+- [yiisoft/yii2/blob/master/framework/di/Container.php](https://github.com/yiisoft/yii2/blob/master/framework/di/Container.php)
+- [Docs](https://www.yiiframework.com/doc/api/2.0/yii-di-container)
