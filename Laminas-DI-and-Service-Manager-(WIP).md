@@ -1,0 +1,2 @@
+- [laminas/laminas-di](https://github.com/laminas/laminas-di)
+- [laminas/laminas-servicemanager](https://github.com/laminas/laminas-servicemanager)
