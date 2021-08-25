@@ -1,1 +1,1 @@
-[silexphp/Pimple](https://github.com/silexphp/Pimple)
+[silexphp/Pimple](https://github.com/silexphp/Pimple) is unmaintained but we can still analyze its structure to see what we can learn.
