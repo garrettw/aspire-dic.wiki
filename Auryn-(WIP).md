@@ -1,1 +1,1 @@
-[rdlowrey/auryn](https://github.com/rdlowrey/auryn)
+[rdlowrey/auryn](https://github.com/rdlowrey/auryn) does not support PSR-11 natively but there's still plenty to learn here.
