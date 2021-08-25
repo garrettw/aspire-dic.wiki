@@ -1,5 +1,5 @@
-## [Dice](https://github.com/Level-2/Dice)
-### Principles
+[Level-2/Dice](https://github.com/Level-2/Dice)
+## Principles
 * Fast and small; achieved via memoization and a reduced amount of ideal OOP
 * Strictly convention-over-configuration, but everything should be configurable
 * Minimal developer interaction should be needed
@@ -11,7 +11,7 @@
 * Will never support configuration in annotations
 * Loosely follows the [X.org design principles](http://en.wikipedia.org/wiki/X_server#Principles); specifically, "Do not add new functionality unless an implementor cannot complete a real application without it."
 
-### Configuration details
+## Configuration details
 * Defaults to creating new objects each time one is required rather than serving up an existing one, but this can be changed for specific instances
 * Passing the DIC object itself into classes is not recommended or specifically supported but can be done
 * Custom parameters can be passed to constructors via the configuration or even in the main method call
@@ -24,7 +24,7 @@
 * Rules are inherited by default (if there is a rule that applies to A and one that applies to B, and B is a subclass of A, both rules will be applied when creating a B (with B's rule taking precedence if there is a conflict)
 * Can reference container's own instance of a given class in any configuration rule
 
-### My opinions
+## My opinions
 * Small size and speed come at the expense of readability and good coding practices. It's a trade-off and there truly isn't a way to fully accomplish both goals at once. Dice accomplishes some impressive speed numbers with some unusual, hard-to-follow techniques.
 * Feature set is limited in some ways, probably intentionally, but some features from other DICs could be nice to have.
 * I have found a limited set of circumstances in which the DIC object might actually need to be passed into objects and can't be avoided. So this could be a useful feature to build in.
