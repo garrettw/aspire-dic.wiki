@@ -1,10 +1,21 @@
 [Level-2/Dice](https://github.com/Level-2/Dice) does not support PSR-11 natively (author's choice) but there's still plenty to learn here.
 
+## Features in brief
+* Small library size
+* Auto-wiring
+* Dynamic (not compiled)
+* Pass custom constructor params at create-time to main function
+* Configure custom constructor params per class
+* Substitute objects of one class for typehints of a different (yet compatible) class/interface
+* "Named instances" (allows for multiple instances of one class, such as when they are configured differently)
+* Rule inheritance with subclasses
+* Post-instantiation method calls which can return either the original object or the method's return value
+* Share a given instance across the entire container or only with a subset of the object tree
+
 ## Principles
 * Fast and small; achieved via memoization and a reduced amount of ideal OOP
 * Strictly convention-over-configuration, but everything should be configurable
 * Minimal developer interaction should be needed
-* Auto-wiring
 * Should be easy to learn
 * Can be configured in pure PHP alone
 * Decidedly NOT a service locator
