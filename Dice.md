@@ -1,4 +1,5 @@
-[Level-2/Dice](https://github.com/Level-2/Dice)
+[Level-2/Dice](https://github.com/Level-2/Dice) does not support PSR-11 natively (author's choice) but there's still plenty to learn here.
+
 ## Principles
 * Fast and small; achieved via memoization and a reduced amount of ideal OOP
 * Strictly convention-over-configuration, but everything should be configurable
