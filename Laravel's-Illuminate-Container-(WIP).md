@@ -1,1 +1,2 @@
-[illuminate/container](https://github.com/illuminate/container)
+- [illuminate/container](https://github.com/illuminate/container)
+- [Docs](https://laravel.com/docs/8.x/container)
