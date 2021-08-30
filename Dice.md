@@ -11,6 +11,7 @@
 * Rule inheritance with subclasses
 * Post-instantiation method calls which can return either the original object or the method's return value
 * Share a given instance across the entire container or only with a subset of the object tree
+* Lazy instances
 
 ## Principles
 * Fast and small; achieved via memoization and a reduced amount of ideal OOP
@@ -41,4 +42,3 @@
 * Feature set is limited in some ways, probably intentionally, but some features from other DICs could be nice to have.
 * I have found a limited set of circumstances in which the DIC object might actually need to be passed into objects and can't be avoided. So this could be a useful feature to build in.
 * As it stands, Dice can't truly replace all factories -- and it would probably be useful to have some factory functionality built in so that it might can come closer to achieving that goal.
-* Dice's support for JSON configuration seems unnecessary. The author says it improves separation of concerns and is cleaner, but I disagree. Writing the config in actual PHP has several advantages, and Dice's workarounds for accomplishing some of the rules in JSON are clunky at best.
