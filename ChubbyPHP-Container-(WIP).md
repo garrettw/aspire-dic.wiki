@@ -1,1 +1,0 @@
-[chubbyphp/chubbyphp-container](https://github.com/chubbyphp/chubbyphp-container)
