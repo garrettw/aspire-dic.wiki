@@ -1,1 +1,0 @@
-[capsulephp/di](https://github.com/capsulephp/di)
