@@ -2,4 +2,4 @@ In my efforts to write a new DIC, it seemed prudent to use [Dice](https://github
 
 I intend to use this space to document my research into the paradigms used by other PHP DICs I can find, which will inform my further development of this library. Under each heading I will list the principles underpinning each library and a bit about how it accomplishes them -- along with any opinions I may have about it.
 
-One resource I've used in compiling this list of libraries is [kocsismate's benchmark](https://kocsismate.github.io/php-di-container-benchmarks/benchmark.html).
+One resource I've used in compiling this list of libraries is [kocsismate's benchmark](https://kocsismate.github.io/php-di-container-benchmarks/benchmark.html). However I am only including libraries that are already somewhat close to doing things the way I prefer. This is why I have excluded Pimple and ChubbyPHP.
