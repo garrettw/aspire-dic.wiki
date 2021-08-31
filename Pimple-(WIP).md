@@ -1,1 +1,0 @@
-[silexphp/Pimple](https://github.com/silexphp/Pimple) is unmaintained and not built for PHP 8, but we can still analyze its structure to see what we can learn.
